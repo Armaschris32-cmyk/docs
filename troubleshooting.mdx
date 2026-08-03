@@ -1,0 +1,148 @@
+---
+title: "Troubleshooting Common MrMightFight Issues"
+sidebarTitle: "Troubleshooting"
+description: "Fix common issues with MrMightFight — generic output, slow generation, login problems, missing lyrics, and export errors."
+---
+
+If something isn't working as expected, the solutions below cover the most common issues MrMightFight users encounter. Start with the section that matches your problem and work through the steps in order.
+
+## Output Quality Issues
+
+<AccordionGroup>
+  <Accordion title="My lyrics feel generic or surface-level">
+    The most common cause of flat output is a vague life event prompt. Abstract descriptions like "I'm going through a difficult period" don't give the AI enough emotional or sensory material to work with.
+
+    **Try these fixes:**
+    - Rewrite your prompt with a specific moment in time rather than a general situation — *"The night I found the voicemail from my father after he died"* is far more generative than *"I lost someone close to me."*
+    - Add sensory details: what you saw, heard, or felt in your body.
+    - Include the emotion you're trying to avoid as well as the one you're leaning into. Contradictions make for richer lyrics.
+    - Switch mythology traditions. Some prompts unlock entirely under a different symbolic system — try **Archetypal Blend** to let the AI pick the best fit.
+  </Accordion>
+
+  <Accordion title="The mythology symbols don't feel connected to my theme">
+    Symbol mismatch usually means the tradition you've chosen doesn't naturally map to the emotional territory of your prompt.
+
+    **Try these fixes:**
+    - Select a different tradition from the dropdown. For example, if you're writing about cycles of loss and renewal, **Egyptian** or **Vedic** traditions may resonate more than **Norse**.
+    - Use **Archetypal Blend** — this mode lets the AI choose the most resonant tradition for your specific prompt rather than locking into one system.
+    - Add a line to your prompt that names the symbolic register you want: *"I want this to feel like a descent and return"* or *"I keep thinking about fire as transformation."*
+  </Accordion>
+
+  <Accordion title="The tone isn't right">
+    The Tone control sets the emotional and stylistic register of the output. If the generated lyric doesn't match the feeling you were going for, tone is usually the lever to adjust.
+
+    **Try these fixes:**
+    - Open the **Tone** selector and choose a different setting before regenerating.
+    - Click **Refine** and type a plain-language instruction: *"Make this more mournful and less defiant"* or *"Shift the tone toward quiet acceptance."*
+    - If no preset tone fits, use Refine to describe the emotional texture you're after in your own words — the AI responds well to specific emotional language.
+  </Accordion>
+
+  <Accordion title="The lyrics rhyme too much / not enough">
+    Rhyme density is controlled through the **Lyric Style** setting.
+
+    **Try these fixes:**
+    - Switch to **Free Verse** to disable rhyme entirely and let the rhythm come from cadence and line breaks instead.
+    - Switch to **ABAB** or **AABB** to enforce consistent end rhyme.
+    - Use **Refine** with a direct instruction: *"Reduce rhyme density"* or *"Add internal rhyme but remove end rhyme."* The AI treats these as precise instructions, not suggestions.
+  </Accordion>
+</AccordionGroup>
+
+## Technical Issues
+
+<AccordionGroup>
+  <Accordion title="Generation is taking longer than 30 seconds">
+    Generation typically completes in 5–10 seconds. Delays beyond 30 seconds usually indicate elevated server load during peak usage hours.
+
+    **Try these fixes:**
+    - Wait a moment, then refresh the page and try generating again.
+    - Check [status.mrmightfight.com](https://status.mrmightfight.com) for any active incidents or scheduled maintenance.
+    - If the issue persists across multiple attempts, try again in 15–20 minutes. Peak load is highest in the evenings (UTC−5 to UTC−8 time zones).
+
+    <Info>
+      Your prompt and settings are preserved during a page refresh — you won't need to re-enter anything after refreshing.
+    </Info>
+  </Accordion>
+
+  <Accordion title="My lyric disappeared after generation">
+    All generated lyrics are auto-saved the moment generation completes, before you take any action.
+
+    **Try these fixes:**
+    - Go to **My Lyrics** in your dashboard — the lyric should appear there with a timestamp.
+    - Use the search bar in My Lyrics if you have a large library. Search by a phrase you remember from the output.
+    - If the lyric genuinely isn't there, it's possible generation failed before completing. Check your browser's console for errors, then try regenerating with the same prompt.
+  </Accordion>
+
+  <Accordion title="Export isn't working">
+    Export failures are most commonly caused by browser permission settings or an outdated browser version.
+
+    **Try these fixes:**
+    - Use the **Copy to Clipboard** button as an immediate fallback — this bypasses the download mechanism entirely.
+    - Try the export in a different browser (Chrome and Firefox are most reliable).
+    - Make sure your browser isn't blocking file downloads for this site. Check your browser's download settings or site permissions.
+    - Disable browser extensions temporarily, especially ad blockers or script blockers, which can interfere with file generation.
+  </Accordion>
+
+  <Accordion title="I can't log in">
+    Login issues most often come down to a password mismatch or using the wrong sign-in method.
+
+    **Try these fixes:**
+    - Click **Forgot Password** on the login page and follow the reset flow.
+    - If you signed up with Google or Apple, make sure you're clicking the correct sign-in button — these accounts do not have a separate email/password and won't work through the standard login form.
+    - Clear your browser cookies for app.mrmightfight.com and try again.
+    - Try logging in through an incognito/private window to rule out a session conflict.
+
+    <Note>
+      If you've tried all of the above and still can't access your account, contact support at support@mrmightfight.com with your account email address.
+    </Note>
+  </Accordion>
+
+  <Accordion title="The page keeps loading indefinitely">
+    An indefinitely loading page is usually caused by a stale cache or a conflicting browser extension.
+
+    **Try these fixes:**
+    - Hard refresh the page: **Cmd + Shift + R** on Mac, **Ctrl + Shift + R** on Windows/Linux.
+    - Clear your browser cache and cookies, then reload.
+    - Open an incognito/private window and navigate to [app.mrmightfight.com](https://app.mrmightfight.com) — if it loads there, a cached file or extension is the cause.
+    - Disable browser extensions one at a time to identify the conflict.
+  </Accordion>
+</AccordionGroup>
+
+## Account Issues
+
+<AccordionGroup>
+  <Accordion title="I'm not receiving the verification email">
+    Verification emails occasionally land in spam or are delayed by email filters.
+
+    **Try these fixes:**
+    - Check your spam, junk, and promotions folders for an email from noreply@mrmightfight.com.
+    - Add noreply@mrmightfight.com to your contacts or safe senders list, then use the **Resend Verification** button on the login page.
+    - If you signed up with a work or school email, your organization's mail filter may be blocking it. Try signing up with a personal email address instead.
+    - Allow up to 5 minutes for delivery before resending.
+  </Accordion>
+
+  <Accordion title="I've hit my generation limit">
+    Free tier generation limits reset automatically on the **1st of each calendar month** at midnight UTC.
+
+    **Try these fixes:**
+    - If you're close to the reset date, wait for the automatic refresh.
+    - Upgrade to **Premium** for unlimited generations — go to **Settings > Billing > Upgrade** to switch plans immediately. Your new limit takes effect instantly.
+    - Check your current usage under **Settings > Usage** to see how many generations you have remaining.
+  </Accordion>
+
+  <Accordion title="I need to cancel my subscription">
+    You can cancel your subscription at any time with no cancellation fee.
+
+    **To cancel:**
+    1. Go to **Settings > Billing > Cancel Subscription**.
+    2. Confirm the cancellation in the dialog that appears.
+    3. You'll retain Premium access until the end of your current billing period, after which your account reverts to the Free tier.
+
+    <Tip>
+      Before cancelling, export any lyrics you want to keep in a format outside the app. Your saved lyrics remain accessible on the Free tier, but some export options are Premium-only.
+    </Tip>
+  </Accordion>
+</AccordionGroup>
+
+<Note>
+  Still stuck? Contact the support team at **support@mrmightfight.com** and include your account email address and a clear description of the issue. Screenshots or screen recordings are always helpful and speed up the resolution process.
+</Note>

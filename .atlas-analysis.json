@@ -1,0 +1,76 @@
+{
+  "projectType": "saas",
+  "projectName": "MrMightFight Lyric Generator",
+  "projectDescription": "An AI-powered lyric generator that draws from esoteric mythology, Akashic records, and current life events to craft deeply personal and spiritually resonant song lyrics.",
+  "theme": "almond",
+  "primaryColor": "#ef7025",
+  "lightColor": "#eec9bc",
+  "darkColor": "#4fa1ab",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Guide",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "how-it-works"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/akashic-records",
+              "concepts/esoteric-mythology",
+              "concepts/life-events",
+              "concepts/lyric-styles"
+            ]
+          },
+          {
+            "group": "Generating Lyrics",
+            "pages": [
+              "guides/your-first-lyric",
+              "guides/using-life-events",
+              "guides/mythology-themes",
+              "guides/refining-output"
+            ]
+          },
+          {
+            "group": "Customization",
+            "pages": [
+              "customization/tone-and-mood",
+              "customization/song-structure",
+              "customization/symbolism"
+            ]
+          },
+          {
+            "group": "Help",
+            "pages": [
+              "faq",
+              "troubleshooting"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "AI lyric generation grounded in esoteric mythology and symbolism",
+    "Akashic record-inspired verse crafting for soul-level storytelling",
+    "Personal life event integration for authentic, meaningful lyrics",
+    "Multiple song structures (verse/chorus, free verse, spoken word)",
+    "Tone and mood controls (mystical, raw, ethereal, grounded)",
+    "Symbolism library drawn from ancient and modern arcane traditions",
+    "Iterative refinement to polish and evolve generated lyrics"
+  ],
+  "publicApiSurface": [
+    "Generate lyrics from prompt + life event inputs",
+    "Select mythology/archetype theme",
+    "Set tone, mood, and style parameters",
+    "Define song structure (verses, chorus, bridge)",
+    "Save and export generated lyrics",
+    "Refine and re-generate selected sections"
+  ]
+}

@@ -1,0 +1,143 @@
+---
+title: "Song Structure: Design the Shape of Your Lyric"
+sidebarTitle: "Song Structure"
+description: "Choose from verse-chorus, through-composed, spoken word, and more structural templates to give your MrMightFight lyrics the right shape for your song."
+---
+
+Structure is the architecture of a lyric. It shapes how emotion builds, releases, and resolves — how tension accumulates across a verse and breaks open in a chorus, how a repeated line gathers new meaning each time it returns, how silence and space can carry as much weight as the words themselves. Before MrMightFight generates a single line, it needs to know the shape you're building toward. Choosing the right structure isn't a technicality — it's one of the most important creative decisions you'll make.
+
+## Available Structures
+
+MrMightFight offers seven core structural templates. Each is built to serve a different kind of lyrical intention, from the familiar architecture of radio-ready songs to the more ancient forms of chant and spoken incantation.
+
+<CardGroup cols={2}>
+  <Card title="Verse-Chorus (V-C-V-C-B-C)" icon="music">
+    **The workhorse of modern songwriting.** Alternating verses carry the narrative forward while the chorus anchors the emotional core. The bridge offers a shift in perspective before the final return.
+
+    ```
+    Verse 1 → Chorus → Verse 2 → Chorus → Bridge → Chorus
+    ```
+
+    Best for: pop, rock, folk, hip-hop. Strong choice when you want a central lyrical hook that rewards repetition.
+  </Card>
+  <Card title="Verse-Only" icon="align-left">
+    **A continuous narrative with no chorus anchor.** Each verse advances the story or meditation without returning to a fixed refrain. The structure feels more like a poem set to music than a traditional song.
+
+    ```
+    Verse 1 → Verse 2 → Verse 3 → Verse 4
+    ```
+
+    Best for: storytelling ballads, protest songs, spoken-narrative styles, and mythological recitation.
+  </Card>
+  <Card title="Through-Composed" icon="wand-magic-sparkles">
+    **Every section is unique — no repetition.** The lyric moves forward like a piece of classical music, with each passage introducing new material. Emotionally complex and often cinematic.
+
+    ```
+    Section A → Section B → Section C → Section D
+    ```
+
+    Best for: experimental, cinematic, or art-song contexts. Pairs especially well with Through-Composed and Akashic Record inputs.
+  </Card>
+  <Card title="Call & Response" icon="arrows-left-right">
+    **An alternating voice structure.** Two voices (or a voice and a chorus/congregation) exchange lines or stanzas. Can represent internal dialogue, sacred invocation, or a duet between the human and the divine.
+
+    ```
+    Call (Voice A) → Response (Voice B) → Call → Response
+    ```
+
+    Best for: spiritual and ritual contexts, duets, and lyrics exploring duality or conflict.
+  </Card>
+  <Card title="Incantation / Chant" icon="infinity">
+    **A repeating phrase with deliberate variations.** A core line or phrase returns throughout, but its surroundings shift — building power through accumulation and subtle difference rather than contrast.
+
+    ```
+    Anchor phrase → Variation 1 → Anchor phrase → Variation 2 → ...
+    ```
+
+    Best for: shamanic, Vedic, ceremonial, and trance-oriented content. Extremely powerful when combined with Dense imagery and Declamatory register.
+  </Card>
+  <Card title="Spoken Word" icon="microphone">
+    **Prose-poetry with no metric structure.** Lines break for breath and emphasis rather than beat. The lyric lives in rhythm and imagery rather than rhyme or meter. Closest to pure literary poetry.
+
+    ```
+    Stanza 1 → Stanza 2 → Stanza 3 (lengths vary freely)
+    ```
+
+    Best for: performance poetry, experimental hip-hop, and any lyric where the music is secondary to the language itself.
+  </Card>
+  <Card title="Haiku Sequence" icon="leaf">
+    **Compressed, imagistic verses in a 5-7-5 syllable structure.** Each haiku functions as a standalone image or moment; together they build a larger emotional or narrative arc. Deceptively powerful at scale.
+
+    ```
+    Haiku 1 → Haiku 2 → Haiku 3 → Haiku 4 → ...
+    ```
+
+    Best for: meditative, nature-based, or Zen-influenced content. Also works brilliantly as a contrast form for Akashic or cosmic themes.
+  </Card>
+</CardGroup>
+
+---
+
+## Setting Section Length
+
+For any structure that includes named sections — verses, choruses, bridges, intros, and outros — you can specify exactly how many lines each section should contain.
+
+<Steps>
+  <Step title="Open Structure Settings">
+    From the generation panel, select your desired structure template and click **Configure Sections**.
+  </Step>
+  <Step title="Set Line Count Per Section">
+    Use the line count input next to each section type. For example:
+    - Verse: **8 lines**
+    - Chorus: **4 lines**
+    - Bridge: **6 lines**
+
+    If you leave a section's count blank, MrMightFight applies a sensible default based on the chosen structure and tradition.
+  </Step>
+  <Step title="Lock or Unlock Sections">
+    Toggle **Lock** on any section to prevent it from being altered during Retone or regeneration passes. This is useful when you've already written a chorus you love and want the AI to build around it rather than replace it.
+  </Step>
+</Steps>
+
+<Info>
+  Line count interacts with **Density** (your Mood Modifier). A dense, 8-line verse will feel substantially heavier than a sparse 8-line verse. If your output feels overwhelming, try reducing line count before reducing density — sometimes a shorter section does more work.
+</Info>
+
+---
+
+## Custom Structures
+
+If none of the preset templates match your vision, you can define your own structure using MrMightFight's custom structure syntax. This gives you complete control over the sequence, type, and length of every section in your lyric.
+
+<Note>
+  **Custom Structure Input Syntax**
+
+  Define your structure as a sequence of labeled sections with line counts in parentheses, connected by `>` arrows:
+
+  ```
+  Intro(4) > Verse(8) > Chorus(4) > Verse(8) > Chorus(4) > Bridge(6) > Chorus(4)
+  ```
+
+  Supported section labels: `Intro`, `Verse`, `Pre-Chorus`, `Chorus`, `Post-Chorus`, `Bridge`, `Outro`, `Interlude`, `Hook`, `Spoken`, and `Chant`. You can use any label more than once (e.g., `Verse(8) > Verse(8)` for a double verse). Line counts are required for custom structures.
+</Note>
+
+To enter a custom structure, select **Custom** from the Structure dropdown in the generation panel and type your sequence directly into the structure field. MrMightFight validates your syntax before generation and will flag any unrecognized labels.
+
+---
+
+## Structure and Tradition
+
+Certain structural forms have deep roots in specific mythological and spiritual traditions. MrMightFight draws on these connections automatically when you combine a structure with a matching tradition in your Source Settings — but it helps to understand the relationships so you can make intentional choices.
+
+| Structure | Traditions It Resonates With | Why |
+|---|---|---|
+| Incantation / Chant | Vedic, Shamanic, Kemetic, Sumerian | These traditions use repetition as a technology — repeated phrases accumulate spiritual force across iterations |
+| Call & Response | West African, Gospel, Yoruba, Haitian Vodou | Rooted in the sacred dialogue between community and the divine, or between the living and the ancestors |
+| Verse-Only | Celtic, Norse, Bardic traditions | The skald and the bard told long stories in verse — continuous narrative without a hook |
+| Through-Composed | Gnostic, Hermetic, Theosophical | Complex, non-repeating structures mirror the initiatory journey through successive planes of understanding |
+| Haiku Sequence | Shinto, Zen, Taoist | Compression and the natural image as a gateway to the ineffable — the whole in a fragment |
+| Spoken Word | Sufi, Beat poetry, Prophetic | The voice as instrument; the poem as transmission rather than performance |
+
+<Tip>
+  You don't have to match structure to tradition — mismatches can be incredibly generative. A Norse mythological theme in Haiku Sequence, or a Vedic cosmology in Spoken Word, can produce something genuinely unexpected. Use the tradition-structure alignment as a starting point, not a constraint.
+</Tip>
