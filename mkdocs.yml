@@ -1,0 +1,6 @@
+site_name: Exodus
+site_description: Documentation site generated from the repository
+nav:
+  - Home: index.md
+theme:
+  name: material
